@@ -1,0 +1,3 @@
+.card { background: var(--card); border: 1px solid var(--line); padding: clamp(14px, 2vw, 20px); border-radius: 14px; box-shadow: 0 2px 5px #173a2110; min-width: 0; }
+.title { margin: 0 0 10px; font-size: 1.1rem; }
+.footer { border-top: 1px solid var(--line); margin-top: 12px; padding-top: 10px; }
